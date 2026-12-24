@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:05:05.956122+08:00",
+  "generated_at": "2026-12-24T22:05:05.297101+08:00",
   "goals": {
     "calories": 1640,
     "water": 2000,
@@ -1287,22 +1287,12 @@
     }
   },
   "macros": {
-    "carbs_pct": 49,
-    "protein_pct": 18,
-    "fat_pct": 33,
-    "total_cal": 1919
+    "carbs_pct": 45,
+    "protein_pct": 19,
+    "fat_pct": 36,
+    "total_cal": 1828
   },
   "trend": [
-    {
-      "date": "2026-12-10",
-      "calories": 1704,
-      "protein": 98,
-      "carbs": 171,
-      "fat": 70,
-      "water": 1260,
-      "net_calories": 1704,
-      "has_fitness": false
-    },
     {
       "date": "2026-12-11",
       "calories": 2060,
@@ -4117,20 +4107,13 @@
   "status": {
     "has_today": false,
     "has_yesterday": false,
-    "today": "2026-12-23",
+    "today": "2026-12-24",
     "is_active": false,
     "is_training_day": false
   },
   "health_score": {
     "today": null,
     "history": [
-      {
-        "date": "2026-12-10",
-        "score": 52,
-        "grade": "⚠️ C",
-        "nutrition": "热量 1704/1652 kcal (20/20); 蛋白 98/150g (10/15); 饮水 1260/2000ml (9/15)",
-        "exercise": "今日无训练 (0/20); 组数 0 (0/10)"
-      },
       {
         "date": "2026-12-11",
         "score": 64,
@@ -4202,9 +4185,9 @@
         "exercise": "训练量 4851kg (20/20); 组数 16 (10/10)"
       }
     ],
-    "range_start": "2026-12-10",
-    "range_end": "2026-12-23",
-    "exported_at": "2026-12-23T22:05:05.941017"
+    "range_start": "2026-12-11",
+    "range_end": "2026-12-24",
+    "exported_at": "2026-12-24T22:05:05.281435"
   },
   "food_library": {
     "items": [
