@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T21:01:42+08:00",
+  "generated_at": "2026-12-25T13:32:59+08:00",
   "overview": {
-    "total_sessions": 73,
-    "total_sessions_recent_4w": 14,
+    "total_sessions": 74,
+    "total_sessions_recent_4w": 13,
     "avg_sessions_per_week": 2.5,
-    "total_sets": 764,
+    "total_sets": 769,
     "total_volume": 259953.1,
     "date_range": {
       "first": "2026-05-31",
-      "last": "2026-12-20"
+      "last": "2026-12-25"
     },
     "preferences": {
       "warmupSets": 2,
@@ -18,11 +18,27 @@
       "currentStatus": "上班后训练频率和强度下降，训练前无补剂（肌酸/氮泵/咖啡均已停用）",
       "adjustmentNote": "训练状态比PR数据弱，推荐重量需适当下调"
     },
-    "muscle_groups_count": 24,
-    "exercises_count": 198,
+    "muscle_groups_count": 27,
+    "exercises_count": 200,
     "fun_fact": "相当于举起了 1.7 头蓝鲸 🐋"
   },
   "sessions": [
+    {
+      "date": "2026-12-25",
+      "split": "pull",
+      "split_label": "拉日",
+      "total_sets": 5,
+      "total_volume": 0.0,
+      "exercises": [
+        "单杠悬挂",
+        "直杆三头下压",
+        "绳索侧平举",
+        "自重引体向上",
+        "高位下拉"
+      ],
+      "duration_min": 11,
+      "note": ""
+    },
     {
       "date": "2026-12-20",
       "split": "push",
@@ -2457,8 +2473,26 @@
       "percentage": 0.1
     },
     {
+      "group": "三角肌中束",
+      "label": "三角肌中束",
+      "total_volume": 0.0,
+      "percentage": 0.0
+    },
+    {
+      "group": "握力/核心",
+      "label": "握力/核心",
+      "total_volume": 0.0,
+      "percentage": 0.0
+    },
+    {
       "group": "有氧",
       "label": "有氧",
+      "total_volume": 0.0,
+      "percentage": 0.0
+    },
+    {
+      "group": "肱三头肌",
+      "label": "肱三头肌",
       "total_volume": 0.0,
       "percentage": 0.0
     }
@@ -2650,6 +2684,13 @@
       "week": "2026-W51",
       "volume": 14395.4,
       "sessions": 50,
+      "is_current": false,
+      "is_latest": false
+    },
+    {
+      "week": "2026-W52",
+      "volume": 0.0,
+      "sessions": 5,
       "is_current": true,
       "is_latest": true
     }
@@ -2657,12 +2698,12 @@
   "exercises": [
     {
       "name": "自重引体向上",
-      "total_sets": 29,
+      "total_sets": 30,
       "max_weight": 74.61,
-      "max_reps": 10.0,
-      "last_date": "2026-12-18",
+      "max_reps": 17.0,
+      "last_date": "2026-12-25",
       "last_weight": 0,
-      "last_reps": 6.0,
+      "last_reps": 17.0,
       "total_volume": 1119.2
     },
     {
@@ -2767,12 +2808,12 @@
     },
     {
       "name": "绳索侧平举",
-      "total_sets": 15,
+      "total_sets": 16,
       "max_weight": 15.8,
       "max_reps": 20,
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-25",
       "last_weight": 0,
-      "last_reps": 8.0,
+      "last_reps": 12.0,
       "total_volume": 1271.8
     },
     {
@@ -2817,12 +2858,12 @@
     },
     {
       "name": "高位下拉",
-      "total_sets": 12,
+      "total_sets": 13,
       "max_weight": 75,
-      "max_reps": 15,
-      "last_date": "2026-12-19",
-      "last_weight": 54.0,
-      "last_reps": 12.0,
+      "max_reps": 20.0,
+      "last_date": "2026-12-25",
+      "last_weight": 0,
+      "last_reps": 20.0,
       "total_volume": 5243.5
     },
     {
@@ -4634,48 +4675,34 @@
       "last_weight": 0,
       "last_reps": 0.0,
       "total_volume": 0.0
+    },
+    {
+      "name": "直杆三头下压",
+      "total_sets": 1,
+      "max_weight": 0,
+      "max_reps": 8.0,
+      "last_date": "2026-12-25",
+      "last_weight": 0,
+      "last_reps": 8.0,
+      "total_volume": 0.0
+    },
+    {
+      "name": "单杠悬挂",
+      "total_sets": 1,
+      "max_weight": 0,
+      "max_reps": 20.0,
+      "last_date": "2026-12-25",
+      "last_weight": 0,
+      "last_reps": 20.0,
+      "total_volume": 0.0
     }
   ],
   "nutrition_link": {
-    "avg_calories": 1879,
-    "avg_protein": 105,
-    "days": 6,
     "targets": {
       "calories": 1800,
       "protein": 150
     },
-    "recent": [
-      {
-        "date": "2026-12-14",
-        "calories": 2182,
-        "protein": 162
-      },
-      {
-        "date": "2026-12-15",
-        "calories": 1810,
-        "protein": 111
-      },
-      {
-        "date": "2026-12-16",
-        "calories": 1520,
-        "protein": 96
-      },
-      {
-        "date": "2026-12-17",
-        "calories": 2089,
-        "protein": 84
-      },
-      {
-        "date": "2026-12-18",
-        "calories": 1840,
-        "protein": 101
-      },
-      {
-        "date": "2026-12-19",
-        "calories": 1832,
-        "protein": 76
-      }
-    ]
+    "recent": []
   },
   "cardio": {
     "total_sessions": 135,
