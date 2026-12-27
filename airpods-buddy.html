@@ -113,6 +113,10 @@
   .faq dd{margin:6px 0 0;color:var(--sub);font-size:15px;line-height:1.8;padding-bottom:18px}
   .faq dd:not(:last-child){border-bottom:1px solid var(--line-2)}
   .faq strong{color:var(--ink)}
+  #tray-click{scroll-margin-top:68px}
+  .tray-status{margin-top:8px}
+  .tray-status a,.tray-demo-caption a{color:#805622;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+  .tray-demo-caption{margin:12px auto 0;max-width:44em;color:#665544;text-align:center;font-size:14px;line-height:1.75;text-wrap:pretty}
 
   /* ===== 宠物演示（桌面 mock） ===== */
   .desk{position:relative;border-radius:var(--r-l);overflow:hidden;border:1px solid var(--line);
@@ -275,7 +279,8 @@
     .intro{text-wrap:balance}
     .tagline b{display:inline-block}
     .logo{width:82px;height:82px;margin-bottom:16px}
-    .duo{grid-template-columns:1fr;justify-items:center}
+    .duo{grid-template-columns:minmax(0,1fr);justify-items:center}
+    .duo .win,.duo .tray-wrap{max-width:100%}
     .desk{height:400px}
     .fr-widget{right:10px;top:10px}
     .fr-panel{width:min(290px,calc(100vw - 20px))}
@@ -318,6 +323,10 @@
   <dl class="faq">
     <dt>耳机刚连过手机，怎么切回电脑？</dt>
     <dd>第一次在 Windows 里打开「设置 → 蓝牙和设备 → 添加设备」，让耳机进入配对模式并选中它。配好后，在捞鱼Pods管家点「连接耳机」，或右键托盘图标选「一键连接」。如果手机仍占着耳机，先在手机上断开，再试一次。</dd>
+    <dt id="tray-click">为什么点托盘图标只打开窗口？</dt>
+    <dd>配对过的耳机可以免费从托盘回连。<strong>左键默认打开主界面</strong>；想单击回连，请在管家的「设置」里找到「左键单击托盘图标」，选择<strong>「快速连接 / 断开」</strong>，再点「完成」。保留默认设置也能右键选「一键连接」。
+      <p class="tray-status">先把鼠标停在图标上。提示「左键连接」再点；提示「左键断开」说明已经连着，继续听就别再点。多副耳机同时连着时，提示「左键选择耳机」，单击后再选要断开的那一副。<a href="https://lyzbcy.github.io/posts/windows-pods-reconnect/#为什么点托盘图标只打开了窗口">查看设置图</a></p>
+    </dd>
     <dt>不买会员，听歌会限时吗？</dt>
     <dd><strong>不会。</strong>日常连接和断开不用登录、签到或消耗积分。积分用完也能继续听。捞鱼Pods管家不提供音乐曲库，音乐平台的订阅和试听规则仍由平台决定。</dd>
     <dt>签到积分是听歌时长吗？</dt>
@@ -346,11 +355,13 @@
       <span class="tb-start">⊞</span>
       <span class="tb-apps"><span>⌕</span><span>📁</span><span>🎵</span></span>
       <span class="tb-right">
-        <span class="tb-tray" id="deskTray" title="点我连接耳机"><img id="deskTrayImg" src="assets/img/airpods-buddy/tray-off.png" alt="托盘图标"></span>
+        <span class="tb-tray" id="deskTray" aria-describedby="tray-demo-note" title="单击模拟连接或断开（已启用快捷切换）"><img id="deskTrayImg" src="assets/img/airpods-buddy/tray-off.png" alt="托盘图标"></span>
         <span class="tb-clock">14:32<br>2026/08/26</span>
       </span>
     </div>
   </div>
+
+  <p class="tray-demo-caption" id="tray-demo-note">这里演示的是开启「快速连接 / 断开」后的操作。客户端默认左键打开主界面。<a href="#tray-click">如何设置？</a></p>
 
   <div class="pet-ctl">
     <button class="pet-btn" data-state="connecting">🔌 连接中</button>
@@ -490,8 +501,9 @@
    规则：每次改页面必须更新 PAGE_VER。
    打开页面时核对远端版本号，不一致则本会话内自动强刷一次；
    用 sessionStorage 防重复刷新（刷完仍不一致就不再刷，杜绝死循环）。 */
-const PAGE_VER="2.2.14";
+const PAGE_VER="2.2.15";
 const PAGE_LOG=[
+  {v:"2.2.15",d:"12-27",t:"补充托盘左键回连设置、状态提示与演示说明。"},
   {v:"2.2.14",d:"12-22",t:"更新基本免费与一键免费回连说明。"},
   {v:"2.2.13",d:"12-22",t:"统一中英文名称为捞鱼Pods管家和 Laoyu Pods，更新产品介绍。"},
   {v:"2.2.12",d:"12-14",t:"应用 v1.9.112 新增账号与桌面授权、签到积分和主动体验，改进高缩放显示，补充联网范围与已知问题。"},
