@@ -5,6 +5,14 @@
   <p data-cvb-status role="status">正在读取已登记作品的真实快照……</p>
   <div data-cvb-results></div>
   <noscript>请启用浏览器 JavaScript 以计算作品排名，或查看<a href="{{ '/posts/内容运营看板/' | relative_url }}">内容运营看板</a>。</noscript>
+  <details class="cvb-maintain">
+    <summary>给维护 Agent：下次从哪里继续，不用重写脚本</summary>
+    <ol>
+      <li>读博客仓库的 <code>AGENTS.md</code> 和 <code>skills/lyzbcy-blog-update/SKILL.md</code>；项目任务书是「跨平台优秀视频看板 / AGENTS.md」。去私有交接记录核对当前部署和上轮回执，不从网页猜登录参数。</li>
+      <li>先用发稿回执登记同稿及平台原生 ID。用现成的 <code>tools/collect_content_browser.py</code> 按授权读取列表；已有核验样本用 <code>tools/refresh_content_remote.py --observations …</code> 导入，不重复采。其他平台优先按需取轻量摘要，只对候选补详情，并给基线留样。遇限频退避，遇验证停止。</li>
+      <li>真实样本走登记库的标准导入与导出；重跑 <code>node --test tests/test_cross_video_board.cjs</code>，再用原文章和公开快照回读作品、各平台采样时点与缺项。刷新本页只读快照，不会抓取账号，不调用模型。</li>
+    </ol>
+  </details>
 </section>
 <link rel="stylesheet" href="{{ '/assets/lib-custom/cross-video-board.css' | relative_url }}">
 <script defer src="{{ '/assets/lib-custom/cross-video-board.js' | relative_url }}"></script>

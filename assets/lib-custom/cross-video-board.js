@@ -53,6 +53,7 @@
       }
       for(const p of c.publications||[]){
         if(!p||p.format!=="video"||p.status!=="published"||!(p.platform in P)||p.content_id!==c.id||typeof p.native_id!=="string"||!p.native_id||!p.account_label||!p.id)continue;
+        if(["paid","boosted","promoted"].includes(String(p.traffic_type||p.traffic_source||"").toLowerCase())||p.promoted===true)continue; // still part of registered-coverage denominator
         if(owners.get(p.platform+"\u001f"+p.native_id)!==1||publicIds.get(p.id)!==1||channelCounts.get(p.platform)!==1)continue;
         pubs.push(p);
       }
@@ -100,13 +101,13 @@
       const response=await fetch(board.dataset.snapshot,{cache:"no-cache",credentials:"omit"});if(!response.ok)throw Error();
       const r=analyze(await response.json()); section.replaceChildren();
       const date=Number.isFinite(r.generatedMs)?new Date(r.generatedMs).toLocaleDateString("zh-CN",{timeZone:"Asia/Shanghai"}):"未知";
-      state.textContent=(r.stale?"历史快照（非今日）":"快照日期")+"："+date+" · "+r.counts.works+" 条母稿 / "+r.counts.published+" 条已发布视频稿件。不含图文改编。";
+      state.textContent=(r.stale?"历史快照（非今日）":"快照日期")+"："+date+" · "+r.counts.works+" 条母稿 / "+r.counts.published+" 条已发布视频稿件。不含图文改编。快照更新不等于每个平台都已刷新。";
       const seen=(k=>P[k]?P[k][0]:k); const metric=k=>P[k]?P[k][1]:"原生指标";
       function renderRow(row,s){
         const wrap=el("article",null,"cvb-case");wrap.append(el("h5",row.title));
         wrap.append(el("p",(s.w.official?(row.coversAll?"所有已登记视频渠道均达标":"多平台达标"):"小样本观察，不进优秀榜")+" · "+row.wins.length+" / "+row.total+" 个已登记视频渠道 · "+s.w.title,"cvb-meta"));
         const lis=el("ul"); for(const v of row.wins){const li=el("li");const u=safeUrl(v.url,v.platform);
-          const platform=el(u?"a":"strong",seen(v.platform));if(u){platform.href=u;platform.rel="noopener noreferrer";platform.target="_blank"}li.append(platform,document.createTextNode("（"+P[v.platform][2]+"）："+v.value.toLocaleString("zh-CN")+" "+metric(v.platform)+"，第 "+v.rank+"/"+v.n+"，发布后 "+v.age.toFixed(1)+" 小时。"));const facts=[["likes","点赞"],["comments","评论"],["favorites","收藏"],["shares","分享"],["follower_gain","作品归因涨粉"]].filter(([k])=>v.metrics[k]!=null).map(([k,t])=>t+" "+v.metrics[k]); if(facts.length)li.append(el("small",facts.join(" · "),"cvb-signals"));lis.append(li)
+          const platform=el(u?"a":"strong",seen(v.platform));if(u){platform.href=u;platform.rel="noopener noreferrer";platform.target="_blank"}li.append(platform,document.createTextNode("（"+P[v.platform][2]+"）："+v.value.toLocaleString("zh-CN")+" "+metric(v.platform)+"，第 "+v.rank+"/"+v.n+"，发布后 "+v.age.toFixed(1)+" 小时；采样 "+v.asOf.slice(0,10)+"。"));const facts=[["likes","点赞"],["comments","评论"],["favorites","收藏"],["shares","分享"],["follower_gain","作品归因涨粉"]].filter(([k])=>v.metrics[k]!=null).map(([k,t])=>t+" "+v.metrics[k]); if(facts.length)li.append(el("small",facts.join(" · "),"cvb-signals"));lis.append(li)
         } wrap.append(lis);return wrap;
       }
       const official=r.sections.filter(s=>s.w.official);
@@ -117,7 +118,7 @@
       const early=r.sections.find(s=>!s.w.official);section.append(el("h4","值得继续观察"));
       if(early.rows.length)early.rows.forEach(row=>section.append(renderRow(row,early)));else section.append(el("p","暂无双平台同窗领先的小样本候选。","cvb-empty"));
       const detail=el("details");detail.append(el("summary","各平台覆盖与判定口径"));detail.append(el("p","每个平台只和同账号、发布时间相差不超过 45 天的视频比。正式榜在 24 小时或 7 天（各 ±1 小时）单独算；同一窗口每个平台至少有 10 条可比作品，且该作品严格超过至少 80% 的其他作品，两平台同时达到才入榜。并列不算超过。早期观察单列：15±3 小时、至少 3 条、严格第一；不能从播放表现推出内容优劣或归因。"));
-      const ul=el("ul");for(const [k,total] of Object.entries(r.platformTotals)){const d=r.dates[k]?new Date(r.dates[k]).toLocaleDateString("zh-CN",{timeZone:"Asia/Shanghai"}):"无";ul.append(el("li",seen(k)+" · "+(P[k]?P[k][2]+" / "+metric(k):"无可比口径")+"：登记 "+total+" 条；24h / 7d 有值 "+(official[0].sampleCounts[k]||0)+" / "+(official[1].sampleCounts[k]||0)+"；最近样本 "+d))}detail.append(ul,el("p","X 曝光、微博阅读和小红书浏览不是视频播放量。平台内做相对比较，不跨平台累加。未登记的平台不在分母，已登记但缺测的平台不算全渠道通过。"));section.append(detail);
+      const ul=el("ul");for(const [k,total] of Object.entries(r.platformTotals)){const d=r.dates[k]?new Date(r.dates[k]).toLocaleDateString("zh-CN",{timeZone:"Asia/Shanghai"}):"无";ul.append(el("li",seen(k)+" · "+(P[k]?P[k][2]+" / "+metric(k):"无可比口径")+"：登记 "+total+" 条；24h / 7d 有值 "+(official[0].sampleCounts[k]||0)+" / "+(official[1].sampleCounts[k]||0)+"；最近样本 "+d))}detail.append(ul,el("p","X 曝光、微博阅读和小红书浏览不是视频播放量。平台内做相对比较，不跨平台累加。未登记的平台不在分母，已登记但缺测的平台不算全渠道通过。已知投流/助推不参与同组打分；未记录投流属性，不代表已验证自然流量。"));section.append(detail);
     }catch{state.textContent="作品快照暂时无法读取，不能判定榜单。原抖音看板和周报仍可在下方查看。";}
   }
   return {analyze,bestObs,safeUrl,mount,WINDOWS};
