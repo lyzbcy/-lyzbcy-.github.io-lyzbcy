@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T10:20:31+08:00",
+  "generated_at": "2026-12-27T14:51:23+08:00",
   "contents": [
     {
       "id": "hot100-004",
@@ -50,20 +50,34 @@
                 "shares": 0,
                 "views": 71
               }
+            },
+            {
+              "publication_id": "hot100-004:bilibili",
+              "observed_at": "2026-12-27T14:45:33+08:00",
+              "data_as_of": "2026-12-27T14:45:33+08:00",
+              "source": "bilibili-public-api",
+              "metrics": {
+                "comments": 0,
+                "favorites": 1,
+                "follower_gain": null,
+                "likes": 2,
+                "shares": 0,
+                "views": 133
+              }
             }
           ],
           "latest": {
             "publication_id": "hot100-004:bilibili",
-            "observed_at": "2026-11-03T11:41:29+08:00",
-            "data_as_of": "2026-11-03T11:41:29+08:00",
+            "observed_at": "2026-12-27T14:45:33+08:00",
+            "data_as_of": "2026-12-27T14:45:33+08:00",
             "source": "bilibili-public-api",
             "metrics": {
               "comments": 0,
               "favorites": 1,
               "follower_gain": null,
-              "likes": 1,
+              "likes": 2,
               "shares": 0,
-              "views": 71
+              "views": 133
             }
           },
           "windows": {
@@ -1134,12 +1148,26 @@
                 "shares": 0,
                 "views": 83
               }
+            },
+            {
+              "publication_id": "hot100-003:bilibili",
+              "observed_at": "2026-12-27T14:45:35+08:00",
+              "data_as_of": "2026-12-27T14:45:35+08:00",
+              "source": "bilibili-public-api",
+              "metrics": {
+                "comments": 0,
+                "favorites": 0,
+                "follower_gain": null,
+                "likes": 1,
+                "shares": 0,
+                "views": 86
+              }
             }
           ],
           "latest": {
             "publication_id": "hot100-003:bilibili",
-            "observed_at": "2026-11-03T11:41:29+08:00",
-            "data_as_of": "2026-11-03T11:41:29+08:00",
+            "observed_at": "2026-12-27T14:45:35+08:00",
+            "data_as_of": "2026-12-27T14:45:35+08:00",
             "source": "bilibili-public-api",
             "metrics": {
               "comments": 0,
@@ -1147,7 +1175,7 @@
               "follower_gain": null,
               "likes": 1,
               "shares": 0,
-              "views": 83
+              "views": 86
             }
           },
           "windows": {}
@@ -2166,20 +2194,34 @@
                 "shares": 0,
                 "views": 108
               }
+            },
+            {
+              "publication_id": "hot100-002:bilibili",
+              "observed_at": "2026-12-27T14:45:37+08:00",
+              "data_as_of": "2026-12-27T14:45:37+08:00",
+              "source": "bilibili-public-api",
+              "metrics": {
+                "comments": 0,
+                "favorites": 1,
+                "follower_gain": null,
+                "likes": 0,
+                "shares": 0,
+                "views": 118
+              }
             }
           ],
           "latest": {
             "publication_id": "hot100-002:bilibili",
-            "observed_at": "2026-11-03T11:41:29+08:00",
-            "data_as_of": "2026-11-03T11:41:29+08:00",
+            "observed_at": "2026-12-27T14:45:37+08:00",
+            "data_as_of": "2026-12-27T14:45:37+08:00",
             "source": "bilibili-public-api",
             "metrics": {
               "comments": 0,
-              "favorites": 2,
+              "favorites": 1,
               "follower_gain": null,
               "likes": 0,
               "shares": 0,
-              "views": 108
+              "views": 118
             }
           },
           "windows": {
@@ -3416,12 +3458,26 @@
                 "shares": 0,
                 "views": 110
               }
+            },
+            {
+              "publication_id": "hot100-001:bilibili",
+              "observed_at": "2026-12-27T14:45:39+08:00",
+              "data_as_of": "2026-12-27T14:45:39+08:00",
+              "source": "bilibili-public-api",
+              "metrics": {
+                "comments": 0,
+                "favorites": 2,
+                "follower_gain": null,
+                "likes": 0,
+                "shares": 0,
+                "views": 119
+              }
             }
           ],
           "latest": {
             "publication_id": "hot100-001:bilibili",
-            "observed_at": "2026-11-03T11:41:29+08:00",
-            "data_as_of": "2026-11-03T11:41:29+08:00",
+            "observed_at": "2026-12-27T14:45:39+08:00",
+            "data_as_of": "2026-12-27T14:45:39+08:00",
             "source": "bilibili-public-api",
             "metrics": {
               "comments": 0,
@@ -3429,7 +3485,7 @@
               "follower_gain": null,
               "likes": 0,
               "shares": 0,
-              "views": 110
+              "views": 119
             }
           },
           "windows": {}
@@ -5803,12 +5859,26 @@
                 "shares": 0,
                 "views": 122
               }
+            },
+            {
+              "publication_id": "ai-town-20261101:bilibili",
+              "observed_at": "2026-12-27T14:45:40+08:00",
+              "data_as_of": "2026-12-27T14:45:40+08:00",
+              "source": "bilibili-public-api",
+              "metrics": {
+                "comments": 0,
+                "favorites": 1,
+                "follower_gain": null,
+                "likes": 1,
+                "shares": 0,
+                "views": 124
+              }
             }
           ],
           "latest": {
             "publication_id": "ai-town-20261101:bilibili",
-            "observed_at": "2026-11-03T11:41:30+08:00",
-            "data_as_of": "2026-11-03T11:41:30+08:00",
+            "observed_at": "2026-12-27T14:45:40+08:00",
+            "data_as_of": "2026-12-27T14:45:40+08:00",
             "source": "bilibili-public-api",
             "metrics": {
               "comments": 0,
@@ -5816,7 +5886,7 @@
               "follower_gain": null,
               "likes": 1,
               "shares": 0,
-              "views": 122
+              "views": 124
             }
           },
           "windows": {}
