@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T13:32:59+08:00",
+  "generated_at": "2026-12-27T18:25:37+08:00",
   "overview": {
-    "total_sessions": 74,
-    "total_sessions_recent_4w": 13,
+    "total_sessions": 75,
+    "total_sessions_recent_4w": 12,
     "avg_sessions_per_week": 2.5,
-    "total_sets": 769,
-    "total_volume": 259953.1,
+    "total_sets": 782,
+    "total_volume": 266434.1,
     "date_range": {
       "first": "2026-05-31",
-      "last": "2026-12-25"
+      "last": "2026-12-27"
     },
     "preferences": {
       "warmupSets": 2,
@@ -19,10 +19,30 @@
       "adjustmentNote": "训练状态比PR数据弱，推荐重量需适当下调"
     },
     "muscle_groups_count": 27,
-    "exercises_count": 200,
-    "fun_fact": "相当于举起了 1.7 头蓝鲸 🐋"
+    "exercises_count": 202,
+    "fun_fact": "相当于举起了 1.8 头蓝鲸 🐋"
   },
   "sessions": [
+    {
+      "date": "2026-12-27",
+      "split": "全身",
+      "split_label": "全身",
+      "total_sets": 13,
+      "total_volume": 6481.0,
+      "exercises": [
+        "史密斯卧推",
+        "器械下胸推胸",
+        "坐姿器械推肩",
+        "坐姿器械髋内收",
+        "悬垂举腿",
+        "深蹲",
+        "蝴蝶机反向飞鸟",
+        "高位下拉",
+        "龙门架绳索夹胸"
+      ],
+      "duration_min": 58,
+      "note": ""
+    },
     {
       "date": "2026-12-25",
       "split": "pull",
@@ -2337,86 +2357,86 @@
     {
       "group": "chest",
       "label": "胸",
-      "total_volume": 51640.5,
-      "percentage": 19.9
+      "total_volume": 52990.5,
+      "percentage": 19.8
     },
     {
       "group": "quads",
       "label": "股四头肌",
-      "total_volume": 32696.0,
-      "percentage": 12.6
+      "total_volume": 33296.0,
+      "percentage": 12.5
     },
     {
       "group": "glutes",
       "label": "臀",
       "total_volume": 23195.0,
-      "percentage": 8.9
+      "percentage": 8.7
     },
     {
       "group": "mid_back",
       "label": "中背",
       "total_volume": 18952.5,
-      "percentage": 7.3
+      "percentage": 7.1
     },
     {
       "group": "lats",
       "label": "背阔",
-      "total_volume": 17303.8,
-      "percentage": 6.7
+      "total_volume": 18578.8,
+      "percentage": 7.0
     },
     {
       "group": "back",
       "label": "背",
       "total_volume": 16984.0,
-      "percentage": 6.5
+      "percentage": 6.4
     },
     {
       "group": "lateral_delt",
       "label": "肩中束",
       "total_volume": 15936.0,
-      "percentage": 6.1
+      "percentage": 6.0
     },
     {
       "group": "hamstrings",
       "label": "腘绳肌",
       "total_volume": 14264.5,
-      "percentage": 5.5
+      "percentage": 5.4
     },
     {
       "group": "triceps",
       "label": "肱三头肌",
       "total_volume": 12844.9,
-      "percentage": 4.9
+      "percentage": 4.8
     },
     {
       "group": "shoulders",
       "label": "肩前束",
-      "total_volume": 11651.7,
+      "total_volume": 12011.7,
       "percentage": 4.5
+    },
+    {
+      "group": "rear_delt",
+      "label": "肩后束",
+      "total_volume": 11124.3,
+      "percentage": 4.2
     },
     {
       "group": "core",
       "label": "核心",
       "total_volume": 10704.5,
-      "percentage": 4.1
+      "percentage": 4.0
     },
     {
       "group": "biceps",
       "label": "肱二头肌",
       "total_volume": 10372.7,
-      "percentage": 4.0
-    },
-    {
-      "group": "rear_delt",
-      "label": "肩后束",
-      "total_volume": 9876.3,
-      "percentage": 3.8
+      "percentage": 3.9
     },
     {
       "group": "unknown",
       "label": "unknown",
-      "total_volume": 3201.3,
-      "percentage": 1.2
+      "total_volume": 4849.3,
+      "percentage": 1.8
     },
     {
       "group": "inner_thigh",
@@ -2428,7 +2448,7 @@
       "group": "背",
       "label": "背",
       "total_volume": 1440.0,
-      "percentage": 0.6
+      "percentage": 0.5
     },
     {
       "group": "upper_chest",
@@ -2689,13 +2709,23 @@
     },
     {
       "week": "2026-W52",
-      "volume": 0.0,
-      "sessions": 5,
+      "volume": 6481.0,
+      "sessions": 18,
       "is_current": true,
       "is_latest": true
     }
   ],
   "exercises": [
+    {
+      "name": "史密斯卧推",
+      "total_sets": 30,
+      "max_weight": 80.0,
+      "max_reps": 18.0,
+      "last_date": "2026-12-27",
+      "last_weight": 50.0,
+      "last_reps": 15.0,
+      "total_volume": 12015.0
+    },
     {
       "name": "自重引体向上",
       "total_sets": 30,
@@ -2707,24 +2737,14 @@
       "total_volume": 1119.2
     },
     {
-      "name": "史密斯卧推",
-      "total_sets": 28,
-      "max_weight": 80.0,
-      "max_reps": 18.0,
-      "last_date": "2026-12-06",
-      "last_weight": 60.0,
-      "last_reps": 12.0,
-      "total_volume": 10665.0
-    },
-    {
       "name": "坐姿器械推肩",
-      "total_sets": 25,
+      "total_sets": 26,
       "max_weight": 45,
       "max_reps": 22,
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-27",
       "last_weight": 30.0,
       "last_reps": 12.0,
-      "total_volume": 5703.5
+      "total_volume": 6063.5
     },
     {
       "name": "坐姿器械飞鸟",
@@ -2817,6 +2837,16 @@
       "total_volume": 1271.8
     },
     {
+      "name": "高位下拉",
+      "total_sets": 15,
+      "max_weight": 75,
+      "max_reps": 20.0,
+      "last_date": "2026-12-27",
+      "last_weight": 50.0,
+      "last_reps": 15.0,
+      "total_volume": 6518.5
+    },
+    {
       "name": "坐姿哑铃推肩",
       "total_sets": 14,
       "max_weight": 20,
@@ -2857,24 +2887,14 @@
       "total_volume": 0.0
     },
     {
-      "name": "高位下拉",
-      "total_sets": 13,
-      "max_weight": 75,
-      "max_reps": 20.0,
-      "last_date": "2026-12-25",
-      "last_weight": 0,
-      "last_reps": 20.0,
-      "total_volume": 5243.5
-    },
-    {
       "name": "蝴蝶机反向飞鸟",
-      "total_sets": 12,
+      "total_sets": 14,
       "max_weight": 61,
       "max_reps": 15,
-      "last_date": "2026-12-06",
-      "last_weight": 60.0,
-      "last_reps": 8.0,
-      "total_volume": 6637.0
+      "last_date": "2026-12-27",
+      "last_weight": 52.0,
+      "last_reps": 12.0,
+      "total_volume": 7885.0
     },
     {
       "name": "坐姿划船",
@@ -2977,6 +2997,16 @@
       "total_volume": 3042.0
     },
     {
+      "name": "悬垂举腿",
+      "total_sets": 7,
+      "max_weight": 74.61,
+      "max_reps": 21,
+      "last_date": "2026-12-27",
+      "last_weight": 0,
+      "last_reps": 20.0,
+      "total_volume": 596.9
+    },
+    {
       "name": "绳索下压",
       "total_sets": 7,
       "max_weight": 55,
@@ -3025,16 +3055,6 @@
       "last_weight": 70.0,
       "last_reps": 12.0,
       "total_volume": 5340.0
-    },
-    {
-      "name": "悬垂举腿",
-      "total_sets": 6,
-      "max_weight": 74.61,
-      "max_reps": 21,
-      "last_date": "2026-12-02",
-      "last_weight": 0,
-      "last_reps": 11.0,
-      "total_volume": 596.9
     },
     {
       "name": "辅助引体向上",
@@ -3377,6 +3397,16 @@
       "total_volume": 780.0
     },
     {
+      "name": "坐姿器械髋内收",
+      "total_sets": 3,
+      "max_weight": 32.0,
+      "max_reps": 12.0,
+      "last_date": "2026-12-27",
+      "last_weight": 32.0,
+      "last_reps": 8.0,
+      "total_volume": 856.0
+    },
+    {
       "name": "分体式卧推",
       "total_sets": 3,
       "max_weight": 30.0,
@@ -3415,6 +3445,16 @@
       "last_weight": 40.0,
       "last_reps": 9.0,
       "total_volume": 800.0
+    },
+    {
+      "name": "龙门架绳索夹胸",
+      "total_sets": 3,
+      "max_weight": 54.0,
+      "max_reps": 13.0,
+      "last_date": "2026-12-27",
+      "last_weight": 54.0,
+      "last_reps": 13.0,
+      "total_volume": 983.2
     },
     {
       "name": "分体式划船",
@@ -3785,16 +3825,6 @@
       "last_weight": 40.0,
       "last_reps": 15.0,
       "total_volume": 1010.0
-    },
-    {
-      "name": "坐姿器械髋内收",
-      "total_sets": 2,
-      "max_weight": 30.0,
-      "max_reps": 12.0,
-      "last_date": "2026-11-15",
-      "last_weight": 30.0,
-      "last_reps": 12.0,
-      "total_volume": 600.0
     },
     {
       "name": "坐姿器械腿弯举",
@@ -4647,16 +4677,6 @@
       "total_volume": 275.0
     },
     {
-      "name": "龙门架绳索夹胸",
-      "total_sets": 1,
-      "max_weight": 21.25,
-      "max_reps": 9.0,
-      "last_date": "2026-12-20",
-      "last_weight": 21.25,
-      "last_reps": 9.0,
-      "total_volume": 191.2
-    },
-    {
       "name": "器械卧推",
       "total_sets": 1,
       "max_weight": 50.0,
@@ -4695,6 +4715,26 @@
       "last_weight": 0,
       "last_reps": 20.0,
       "total_volume": 0.0
+    },
+    {
+      "name": "深蹲",
+      "total_sets": 1,
+      "max_weight": 50.0,
+      "max_reps": 12.0,
+      "last_date": "2026-12-27",
+      "last_weight": 50.0,
+      "last_reps": 12.0,
+      "total_volume": 600.0
+    },
+    {
+      "name": "器械下胸推胸",
+      "total_sets": 1,
+      "max_weight": 50.0,
+      "max_reps": 12.0,
+      "last_date": "2026-12-27",
+      "last_weight": 50.0,
+      "last_reps": 12.0,
+      "total_volume": 600.0
     }
   ],
   "nutrition_link": {
