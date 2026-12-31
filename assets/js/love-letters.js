@@ -12,9 +12,10 @@ let isPlaying = false;
 /**
  * 页面加载后初始化
  */
-document.addEventListener("DOMContentLoaded", function() {
+function mountLetterCards() {
   const container = document.getElementById("love-letters-container");
-  if (!container) return;
+  if (!container || container.dataset.ready) return;
+  container.dataset.ready = '1';
 
   loveLettersData = loadLettersFromDOM();
   renderLetterCards(container);
@@ -24,6 +25,18 @@ document.addEventListener("DOMContentLoaded", function() {
   document.addEventListener('keydown', function(e) {
     if (e.key === 'Escape') closeModal();
   });
+}
+document.addEventListener('DOMContentLoaded', function () {
+  mountLetterCards();
+  const target = document.getElementById('protected-content');
+  if (!target || document.getElementById('love-letters-container')) return;
+  const observer = new MutationObserver(function () {
+    if (document.getElementById('love-letters-container')) {
+      observer.disconnect();
+      mountLetterCards();
+    }
+  });
+  observer.observe(target, {childList:true, subtree:true});
 });
 
 /**
@@ -163,6 +176,14 @@ function openLetterModal(letter) {
     destroyAudio();
   }
 
+  var annual = overlay.querySelector('.annual-reader-26');
+  if (annual) {
+    var frame = document.createElement('iframe');
+    frame.title = '2026 年度情书';
+    frame.src = 'https://baby.lyzbcy.top/2026/open-letter.html';
+    frame.style.cssText = 'width:100%;height:clamp(340px,59dvh,760px);border:none;border-radius:16px;display:block;margin-bottom:12px';
+    annual.prepend(frame);
+  }
   overlay.classList.add('active');
   document.body.style.overflow = 'hidden';
 }
@@ -173,6 +194,7 @@ function openLetterModal(letter) {
 function closeModal() {
   var overlay = document.getElementById('letterModalOverlay');
   if (!overlay) return;
+  overlay.querySelectorAll('.annual-reader-26 iframe').forEach(function (frame) { frame.remove(); });
   overlay.classList.remove('active');
   document.body.style.overflow = '';
   destroyAudio();
